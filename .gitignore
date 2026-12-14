@@ -1,0 +1,16 @@
+# Python temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
+
+# Microsoft Office temporary files
+~$*
+
+# Environment files
+.env
+.venv/
+venv/
